@@ -1,0 +1,11 @@
+export { default as Hero } from "./Hero";
+export { default as StrategyAtAGlanceSection } from "./StrategyAtAGlanceSection";
+export { default as OnThisPageNav } from "./OnThisPageNav";
+export { default as EstateMapSection } from "./EstateMapSection";
+export { default as SharedFoundationsSection } from "./SharedFoundationsSection";
+export { default as OperatingModelSection } from "./OperatingModelSection";
+export { default as MaturityModelSection } from "./MaturityModelSection";
+export { default as TrustSection } from "./TrustSection";
+export { default as DeveloperSection } from "./DeveloperSection";
+export { default as ResearchSection } from "./ResearchSection";
+export { default as NextStepSection } from "./NextStepSection";
