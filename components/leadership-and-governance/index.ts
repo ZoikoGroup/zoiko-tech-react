@@ -1,5 +1,10 @@
-export { default as LeadershipHero } from "./LeadershipHero";
-export { default as StrategicLeadership } from "./StrategicLeadership";
-export { default as InstitutionalGovernance } from "./InstitutionalGovernance";
-export { default as EthicalAiCompliance } from "./EthicalAiCompliance";
-export { default as CultureOfAccountability } from "./CultureOfAccountability";
+export { default as Hero } from "./Hero";
+export { default as OnThisPageNav } from "./OnThisPageNav";
+export { default as OverviewSection } from "./OverviewSection";
+export { default as LeadershipSection } from "./LeadershipSection";
+export { default as GovernanceModelSection } from "./GovernanceModelSection";
+export { default as TechnologyGovernanceSection } from "./TechnologyGovernanceSection";
+export { default as DecisionPrinciplesSection } from "./DecisionPrinciplesSection";
+export { default as GovernanceDisclosuresSection } from "./GovernanceDisclosuresSection";
+export { default as GovernanceFactsSection } from "./GovernanceFactsSection";
+export { default as ContinueExploringSection } from "./ContinueExploringSection";
