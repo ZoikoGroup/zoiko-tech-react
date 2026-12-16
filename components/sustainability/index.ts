@@ -1,4 +1,8 @@
-export { default as ZoikoImpactHeroSection } from "./ZoikoImpactHeroSection";
-export { default as ZoikoSustainableFutureSection } from "./ZoikoSustainableFutureSection";
-export { default as ZoikoHumanCenteredInnovationSection } from "./ZoikoHumanCenteredInnovationSection";
-export { default as ZoikoESGAndDiversitySection } from "./ZoikoESGAndDiversitySection";
+export { HeroSection } from "./HeroSection";
+export { OnThisPageNav } from "./OnThisPageNav";
+export { ApproachSection } from "./ApproachSection";
+export { EvidenceLanesSection } from "./EvidenceLanesSection";
+export { IndicatorsAndStoriesSection } from "./IndicatorsAndStoriesSection";
+export { MethodologySection } from "./MethodologySection";
+export { EvidenceLibrarySection } from "./EvidenceLibrarySection";
+export { QuestionsAndCtaSection } from "./QuestionsAndCtaSection";
