@@ -19,7 +19,7 @@ export default function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-center mix-blend-multiply opacity-70"
         />
       </div>
 
