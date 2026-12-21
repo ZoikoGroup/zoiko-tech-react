@@ -1,0 +1,10 @@
+export { IntegrationsClient } from "./IntegrationsClient";
+export { HeroAndSearchSection } from "./HeroAndSearchSection";
+export { VerifiedCatalogSection } from "./VerifiedCatalogSection";
+export { PatternLibrarySection } from "./PatternLibrarySection";
+export { ComparePatternsSection } from "./ComparePatternsSection";
+export { PhotoStripSection } from "./PhotoStripSection";
+export { PrerequisitesSection } from "./PrerequisitesSection";
+export { LifecycleLabelsSection } from "./LifecycleLabelsSection";
+export { NextStepsSection } from "./NextStepsSection";
+export { FaqSection } from "./FaqSection";
