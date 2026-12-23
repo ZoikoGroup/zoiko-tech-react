@@ -190,7 +190,7 @@ const aiInfrastructure = [
   {
     title: "Cloud & Digital Infrastructure",
     description: "Secure, scalable and always on",
-    href: "/cloud-digital-infrastructure",
+    href: "/cloud-infrastructure",
     icon:
       "/technologymegamenu/cloud-digital-infrastructure.png",
   },
