@@ -206,7 +206,7 @@ const resources: FooterItem[] = [
   { label: "Developer Resources", href: "/developer-resources" },
   { label: "Trust Center", href: "/trust-center" },
   { label: "Newsroom", href: "/newsroom" },
-  { label: "Press & Media", href: "/press-and-media" },
+  { label: "Press & Media", href: "/press-media" },
 ];
 
 const company: FooterItem[] = [
