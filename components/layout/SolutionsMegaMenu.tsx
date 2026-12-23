@@ -201,7 +201,7 @@ const coreSolutions = [
   {
     title: "Cloud & Developer Infrastructure",
     description: "Scalable cloud and developer solutions",
-    href: "#",
+    href: "/cloud-infrastructure",
     icon: "/SolutionsMegaMenu/cloud-developer-infrastructure.png",
   },
   {
@@ -209,6 +209,12 @@ const coreSolutions = [
     description: "Connect, modernize and transform",
     href: "/modernization-integration",
     icon: "/SolutionsMegaMenu/modernization-integration.png",
+  },
+  {
+    title: "Healthcare & AgeTech",
+    description: "Technology for better care and aging",
+    href: "/healthcare-agetech",
+    icon: "/SolutionsMegaMenu/technology-saas.png",
   },
 ];
 
@@ -241,6 +247,12 @@ const operationsSolutions = [
     href: "#",
     icon: "/SolutionsMegaMenu/communications-collaboration.png",
   },
+  {
+    title: "Business Operations",
+    description: "Streamline operations and scale execution",
+    href: "/solutions-business-operations",
+    icon: "/SolutionsMegaMenu/hr-payroll-revenue-operations.png",
+  },
 ];
 
 /* =========================================================
@@ -271,6 +283,12 @@ const trustSolutions = [
     description: "Responsible AI for lasting trust",
     href: "#",
     icon: "/SolutionsMegaMenu/ai-governance-assurance.png",
+  },
+  {
+    title: "Customer & Local Commerce",
+    description: "Connected, local customer experiences",
+    href: "/customer-local-commerce",
+    icon: "/SolutionsMegaMenu/communications-collaboration.png",
   },
 ];
 

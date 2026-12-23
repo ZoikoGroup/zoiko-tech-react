@@ -187,6 +187,12 @@ const newsCompany = [
     href: "/media-resources",
     icon: "/resourcemegamenu/media-resources.png",
   },
+  {
+    title: "Press & Media",
+    description: "Press information and media coverage",
+    href: "/press-media",
+    icon: "/resourcemegamenu/media-resources.png",
+  },
 ];
 
 /* =========================================================

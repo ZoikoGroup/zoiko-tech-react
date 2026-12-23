@@ -66,7 +66,7 @@ const solutions: FooterItem[] = [
   },
   {
     label: "Business Operations",
-    href: "/solutions/business-operations",
+    href: "/solutions-business-operations",
   },
   {
     label: "Telecom Infrastructure",
@@ -74,7 +74,7 @@ const solutions: FooterItem[] = [
   },
   {
     label: "Cloud & Developer Infrastructure",
-    href: "/solution-zoiko-cloud-developer-infrastructure",
+    href: "/cloud-infrastructure",
   },
   {
     label: "Cybersecurity & Protection",
@@ -90,11 +90,11 @@ const solutions: FooterItem[] = [
   },
   {
     label: "Customer & Local Commerce",
-    href: "/solutions/customer-local-commerce",
+    href: "/customer-local-commerce",
   },
   {
     label: "Healthcare & AgeTech",
-    href: "/solutions/healthcare-agetech",
+    href: "/healthcare-agetech",
   },
   {
     label: "Media & Streaming",
@@ -164,7 +164,7 @@ const technology: FooterItem[] = [
   },
   {
     label: "Cloud Infrastructure",
-    href: "/technology/cloud-infrastructure",
+    href: "/cloud-infrastructure",
   },
   {
     label: "Developer Platform",
@@ -206,7 +206,7 @@ const resources: FooterItem[] = [
   { label: "Developer Resources", href: "/developer-resources" },
   { label: "Trust Center", href: "/trust-center" },
   { label: "Newsroom", href: "/newsroom" },
-  { label: "Press & Media", href: "/press-and-media" },
+  { label: "Press & Media", href: "/press-media" },
 ];
 
 const company: FooterItem[] = [
