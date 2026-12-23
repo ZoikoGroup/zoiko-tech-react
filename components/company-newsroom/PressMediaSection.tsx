@@ -36,14 +36,14 @@ export default function PressMediaSection() {
       id="press-and-media"
       className="relative w-full bg-[#03201F] py-16 sm:py-20 overflow-hidden scroll-mt-24"
     >
-      {/* Background Image */}
+      {/* Background Image (white-ground mesh inverted + screened onto #03201F) */}
       <div className="absolute inset-0 pointer-events-none z-0">
         <Image
           src="/company-newsroom/press-media-bg.webp"
           alt=""
           fill
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-center invert mix-blend-screen opacity-45"
         />
       </div>
 
