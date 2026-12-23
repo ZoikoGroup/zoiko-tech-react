@@ -1,5 +1,8 @@
-export { default as SupplierCodeOfConductSection } from "./SupplierCodeOfConductSection";
-export { default as HumanRightsAndLaborPracticesSection } from "./HumanRightsAndLaborPracticesSection";
-export { default as DataProtectionAndEthicalConductSection } from "./DataProtectionAndEthicalConductSection";
-export { default as EnvironmentalSustainabilityAndSubcontractorSection } from "./EnvironmentalSustainabilityAndSubcontractorSection";
-export { default as ReportingMisconductSection } from "./ReportingMisconductSection";
+export { HeroSection } from "./HeroSection";
+export { SupplierFitSection } from "./SupplierFitSection";
+export { ProcurementPathSection } from "./ProcurementPathSection";
+export { EligibilitySection } from "./EligibilitySection";
+export { PrinciplesSection } from "./PrinciplesSection";
+export { SourcingNoticesAndStripSection } from "./SourcingNoticesAndStripSection";
+export { SupplierRoutesSection } from "./SupplierRoutesSection";
+export { FaqSection } from "./FaqSection";

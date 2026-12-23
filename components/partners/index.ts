@@ -1,8 +1,8 @@
-export { default as PartnersClient } from "./PartnersClient";
-export { default as HeroSection } from "./HeroSection";
-export { default as PartnerPathsSection } from "./PartnerPathsSection";
-export { default as CollaborationProcessSection } from "./CollaborationProcessSection";
-export { default as EvaluationAreasSection } from "./EvaluationAreasSection";
-export { default as PartnerInterestSection } from "./PartnerInterestSection";
-export { default as BeforeYouApplySection } from "./BeforeYouApplySection";
-export { default as TrustAndCtaSection } from "./TrustAndCtaSection";
+export { HeroAndRoutesSection } from "./HeroAndRoutesSection";
+export { ThemesSection } from "./ThemesSection";
+export { EligibilitySection } from "./EligibilitySection";
+export { HowInquiriesWorkSection } from "./HowInquiriesWorkSection";
+export { InquiryFormSection } from "./InquiryFormSection";
+export { VisualStripSection } from "./VisualStripSection";
+export { DestinationsSection } from "./DestinationsSection";
+export { FaqSection } from "./FaqSection";
