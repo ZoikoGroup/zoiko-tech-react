@@ -1,0 +1,14 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as OnThisPageNav } from "./OnThisPageNav";
+export { default as RolesSection } from "./RolesSection";
+export { default as ScopeResponsibilitySection } from "./ScopeResponsibilitySection";
+export { default as LifecycleSection } from "./LifecycleSection";
+export { default as RiskClassificationSection } from "./RiskClassificationSection";
+export { default as EvaluationSection } from "./EvaluationSection";
+export { default as HumanOversightSection } from "./HumanOversightSection";
+export { default as InventorySection } from "./InventorySection";
+export { default as ChangeControlSection } from "./ChangeControlSection";
+export { default as IncidentsSection } from "./IncidentsSection";
+export { VendorsBordersSection } from "./VendorsBordersSection";
+export { FaqSection } from "./FaqSection";
+export { ContactAndRelatedSection } from "./ContactAndRelatedSection";
