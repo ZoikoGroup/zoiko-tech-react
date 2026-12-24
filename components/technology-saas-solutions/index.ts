@@ -1,0 +1,12 @@
+export { default as TechSaasHeroSection } from "./TechSaasHeroSection";
+export { default as TechSaasAnchorBar } from "./TechSaasAnchorBar";
+export { default as TechSaasWhoSection } from "./TechSaasWhoSection";
+export { default as TechSaasCapabilitiesSection } from "./TechSaasCapabilitiesSection";
+export { default as TechSaasUseCasesSection } from "./TechSaasUseCasesSection";
+export { default as TechSaasHowItWorksSection } from "./TechSaasHowItWorksSection";
+export { default as TechSaasInteroperabilitySection } from "./TechSaasInteroperabilitySection";
+export { default as TechSaasTrustSection } from "./TechSaasTrustSection";
+export { default as TechSaasEvidenceSection } from "./TechSaasEvidenceSection";
+export { default as TechSaasChecklistSection } from "./TechSaasChecklistSection";
+export { default as TechSaasFaqSection } from "./TechSaasFaqSection";
+export { default as TechSaasTalkRelatedSection } from "./TechSaasTalkRelatedSection";
